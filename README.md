@@ -115,9 +115,28 @@ If the raw CSVs are not present, obtain the three listed tables from the dataset
 
 ### 2. Create an isolated Python environment
 
-The recorded V4 execution used **Python 3.13.5**. Use that version for the closest match to the reference environment. The requirements file pins the recorded direct and execution-related dependencies, rather than every transitive dependency.
+The reference V4 execution used **Python 3.13.5**. The `requirements.txt` file pins the direct notebook and execution-related dependencies for reproducibility.
 
-macOS / Linux:
+#### Option A: Conda (Recommended)
+
+```bash
+conda create -n cis5450_v4 python=3.13.5 -y
+conda activate cis5450_v4
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name cis5450_v4 --display-name "CIS5450 V4"
+```
+
+In VS Code:
+
+1. Install the Python and Jupyter extensions.
+2. Open `notebooks/CIS5450_Final_Project_V4.ipynb`.
+3. Click the kernel selector in the upper-right corner.
+4. Select **CIS5450 V4**.
+5. Restart the kernel and run all cells.
+
+If the new kernel is not visible, refresh the kernel list or reload the VS Code window.
+
+#### Option B: Python venv (macOS / Linux)
 
 ```bash
 python3.13 -m venv .venv
@@ -126,7 +145,18 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-For a browser-based notebook interface, optionally install JupyterLab (`python -m pip install jupyterlab`). Alternatively, open the notebook in VS Code with the Python and Jupyter extensions and select the `.venv` kernel.
+Select the `.venv` Python environment as the notebook kernel in VS Code.
+
+For a browser-based notebook interface, optionally install JupyterLab (`python -m pip install jupyterlab`).
+
+#### Verify the environment
+
+```bash
+python --version
+python -m pip check
+```
+
+The recommended Python version is **3.13.5**. Exact numerical replication across different operating systems and hardware is not guaranteed.
 
 ### 3. Run the final notebook
 
