@@ -9,7 +9,7 @@ We develop and evaluate an order-level risk-ranking pipeline using the public Br
 ## Start here
 
 - [Final annotated notebook (V4)](notebooks/CIS5450_Final_Project_V4.ipynb) — authoritative research results and complete executable workflow.
-- [Difficulty Topics notebook](notebooks/CIS_5450_Project_Difficulty_Topics_Completed.ipynb) — implementation, rationale, results, and code locations for three advanced concepts.
+- [Difficulty Topics notebook](notebooks/CIS_5450_Project_Difficulty_Topics.ipynb) — implementation, rationale, results, and code locations for three advanced concepts.
 - [Presentation slides (PDF)](presentation/CIS5450_Final_Presentation.pdf) · [PowerPoint](presentation/CIS5450_Final_Presentation.pptx)
 - [Interactive visualization library](presentation/CIS5450_Interactive_Visualization_Library.html) — download and open in a browser; no server required.
 - [Environment requirements](requirements.txt)
@@ -88,18 +88,19 @@ CIS5450_FINAL_PROJECT/
 │   ├── 03_hypothesis_testing.ipynb
 │   ├── 04_modeling.ipynb
 │   ├── CIS5450_Final_Project_V4.ipynb
-│   └── CIS_5450_Project_Difficulty_Topics_Completed.ipynb
+│   └── CIS_5450_Project_Difficulty_Topics.ipynb
 ├── presentation/
 │   ├── CIS5450_Final_Presentation.pptx
 │   ├── CIS5450_Final_Presentation.pdf
 │   ├── CIS5450_Presentation_Static.pptx
 │   ├── CIS5450_Interactive_Visualization_Library.html
-│   └── CIS5450_English_Recording_Script.md
+│   ├── CIS5450_English_Recording_Script.md
+│   └── CIS5450_English_Recording_Script.pdf
 ├── requirements.txt
 └── README.md
 ```
 
-The four original notebooks document development history. Use V4 for the integrated analysis and final reported results. Optional backup and experiment files are omitted from this tree.
+The four original notebooks document development history. Use V4 for the integrated analysis and final reported results.
 
 ## Reproduce the analysis
 
