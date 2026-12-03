@@ -80,7 +80,6 @@ CIS5450_FINAL_PROJECT/
 │   │   └── olist_customers_dataset.csv
 │   └── processed/
 │       └── olist_cleaned.csv
-├── experiments/                         # Exploratory experiments, if retained
 ├── images/
 │   └── er_diagram.svg
 ├── notebooks/
